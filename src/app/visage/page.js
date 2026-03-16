@@ -54,6 +54,7 @@ export default function Visage() {
         description:
           "Soin signature Ella Baché à la tomate antioxydante pour retrouver une peau lisse et lumineuse.",
         details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        optionPointsNoirs: true,
         brand: "Ella Baché",
         type: "anti-age",
         featured: true,
@@ -65,6 +66,7 @@ export default function Visage() {
         price: "115€",
         description: "Soin ciblé rides et fermeté.",
         details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        optionPointsNoirs: true,
         brand: "Ella Baché",
         type: "anti-age",
         featured: true,
@@ -76,6 +78,7 @@ export default function Visage() {
         price: "130€",
         description: "Soin anti-âge global.",
         details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        optionPointsNoirs: true,
         brand: "Ella Baché",
         type: "anti-age",
         featured: true,
