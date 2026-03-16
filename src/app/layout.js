@@ -25,9 +25,9 @@ export const metadata = {
     template: "%s | Serenity Spa Noémie Saddier",
   },
   description:
-    "🌸 Serenity Spa Noémie Saddier à La Roche-sur-Foron : spa privatif luxueux avec hammam, sauna, jacuzzi. Institut de beauté premium, soins esthétiques MySpa, HydraFace, LED thérapie, Skinnéo, massages bien-être en Haute-Savoie. Réservation en ligne disponible.",
+    "🌸 Serenity Spa Noémie Saddier à La Roche-sur-Foron : spa privatif luxueux avec hammam, sauna, jacuzzi. Institut de beauté premium, soins esthétiques MySpa, Ella Baché, Hydraskin, LED thérapie, Skinnéo, massages bien-être en Haute-Savoie. Réservation en ligne disponible.",
   keywords:
-    "spa privatif La Roche-sur-Foron, Noémie Saddier, institut beauté Haute-Savoie, hammam sauna jacuzzi, massages bien-être, soins visage MySpa, HydraFace Yumi Beauty, LED thérapie, Skinnéo stimulation, épilation, manucure pédicure, soins esthétiques, spa privatif 74, détente relaxation, centre bien-être La Roche, massage pierre chaude, soin anti-âge, cure beauté",
+    "spa privatif La Roche-sur-Foron, Noémie Saddier, institut beauté Haute-Savoie, hammam sauna jacuzzi, massages bien-être, soins visage MySpa, Ella Baché, Hydraskin Yumi Beauty, LED thérapie, Skinnéo stimulation, épilation, manucure pédicure, soins esthétiques, spa privatif 74, détente relaxation, centre bien-être La Roche, massage pierre chaude, soin anti-âge, cure beauté",
   authors: [
     { name: "Noémie Saddier", url: "https://serenityspanoemiesaddier.fr" },
   ],
@@ -46,7 +46,7 @@ export const metadata = {
     title:
       "Serenity Spa Noémie Saddier - Spa Privatif Luxueux à La Roche-sur-Foron",
     description:
-      "🌸 Découvrez notre spa privatif unique avec hammam, sauna, jacuzzi à La Roche-sur-Foron. Institut de beauté premium proposant soins visage MySpa, HydraFace, LED thérapie, massages bien-être. Réservez votre moment de détente en Haute-Savoie.",
+      "🌸 Découvrez notre spa privatif unique avec hammam, sauna, jacuzzi à La Roche-sur-Foron. Institut de beauté premium proposant soins visage MySpa, Ella Baché, Hydraskin, LED thérapie, massages bien-être. Réservez votre moment de détente en Haute-Savoie.",
     url: "https://serenityspanoemiesaddier.fr",
     siteName: "Serenity Spa Noémie Saddier",
     locale: "fr_FR",
@@ -161,9 +161,9 @@ export default function RootLayout({ children }) {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "HydraFace by Yumi Beauty",
+                name: "Hydraskin by Yumi Beauty",
                 description:
-                  "Technologie HydraFace pour nettoyage profond et régénération",
+                  "Technologie Hydraskin pour nettoyage profond et régénération",
               },
             },
             {

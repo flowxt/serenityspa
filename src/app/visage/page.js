@@ -8,45 +8,80 @@ import Footer from "../../components/Footer";
 import CustomDropdown from "../../components/CustomDropdown";
 
 export default function Visage() {
-  const [activeTab, setActiveTab] = useState("traditionnels");
+  const [activeTab, setActiveTab] = useState("ellabache");
 
   // Onglets disponibles
   const tabs = [
-    { id: "traditionnels", name: "Soins Visages Traditionnels", icon: "🌸" },
-    { id: "hydraface", name: "Hydraface by Yumi", icon: "💎" },
+    { id: "ellabache", name: "Soins Visage Manuel Ella Baché", icon: "🌹" },
+    { id: "traditionnels", name: "Soins Visages Manuel MySpa", icon: "🌸" },
+    { id: "hydraface", name: "Hydraskin by Yumi", icon: "💎" },
     { id: "led", name: "Led Thérapie", icon: "💡" },
     { id: "skinneo", name: "Skinnéo Stimulation", icon: "⚡" },
   ];
 
   // Données des soins visage organisées par onglet
   const soinsData = {
-    traditionnels: [
+    ellabache: [
       {
-        id: 1,
-        name: "Rituel Lift Yeux",
+        id: 100,
+        name: "Soin Express Tomate Glow",
         duration: "30 min",
-        price: "40€",
+        price: "60€",
         description:
-          "Soin ciblé contour des yeux pour retrouver un regard reposé et lumineux.",
-        details:
-          "Ce soin peut s'intégrer dans un autre soin visage MySpa (12€)",
-        brand: "MySpa",
-        type: "traditionnel",
-      },
-      {
-        id: 2,
-        name: "Rituel Express Oxygénant",
-        duration: "30 min",
-        price: "50€",
-        durationWithLed: "avec LED thérapie",
-        priceWithLed: "90€",
-        description:
-          "Ce soin express adapté à tous, laissera votre peau hydratée et oxygénée.",
-        details: "Nettoyage, gommage, masque, crème.",
-        brand: "MySpa",
-        type: "traditionnel",
+          "Soin express pour retrouver un coup d'éclat et une peau lumineuse.",
+        optionPointsNoirs: true,
+        brand: "Ella Baché",
         featured: true,
       },
+      {
+        id: 101,
+        name: "Soins Essentiels au Choix",
+        duration: "1h",
+        price: "85€",
+        description:
+          "Choisissez votre soin en fonction des besoins de votre peau.",
+        details:
+          "💧 Hydra Repulp (Hydratant et repulpant) - 🧴 Nutri Action (Peau sèche, très sèche) - 🌿 Pur Aromatics (Peau grasse, acné) - 🌸 Sensibeautics (Peau sensible, réactive, atopique)\n\n* Ces soins incluent un double gommage aux AHA / PHA (sauf Sensibeautics)",
+        optionPointsNoirs: true,
+        brand: "Ella Baché",
+        featured: true,
+      },
+      {
+        id: 102,
+        name: "Tomate Glow",
+        duration: "1h15",
+        price: "105€",
+        description:
+          "Soin signature Ella Baché à la tomate antioxydante pour retrouver une peau lisse et lumineuse.",
+        details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        brand: "Ella Baché",
+        type: "anti-age",
+        featured: true,
+      },
+      {
+        id: 103,
+        name: "Green Filler",
+        duration: "1h30",
+        price: "115€",
+        description: "Soin ciblé rides et fermeté.",
+        details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        brand: "Ella Baché",
+        type: "anti-age",
+        featured: true,
+      },
+      {
+        id: 104,
+        name: "Skinissime",
+        duration: "1h30",
+        price: "130€",
+        description: "Soin anti-âge global.",
+        details: "Ces soins incluent un peeling aux AHA (sauf peau sensible)",
+        brand: "Ella Baché",
+        type: "anti-age",
+        featured: true,
+      },
+    ],
+    traditionnels: [
       {
         id: 3,
         name: "Rituel Visage au Choix",
@@ -57,7 +92,7 @@ export default function Visage() {
         description:
           "Voyage sensoriel avec trois univers au choix selon votre type de peau.",
         details:
-          "🏝️ Lagons de Polynésie (Toutes peaux) - 👑 Cléopâtre (Peau mixte à grasse) - 🌸 Secrets du Japon (Peau sensible).",
+          "🏝️ Source et Lagons (Hydratation éclat) - 👑 Source de Pureté (Peau mixte à grasse) - 🌸 Source de Confort (Peau sensible).",
         brand: "MySpa",
         featured: true,
       },
@@ -71,17 +106,6 @@ export default function Visage() {
         description:
           "Soin anti-âge aux actifs d'exception pour retrouver jeunesse et vitalité.",
         details: "Rides et fermeté.",
-        brand: "MySpa",
-        featured: true,
-      },
-      {
-        id: 5,
-        name: "Rituel Jeunesse - Effet Tenseur",
-        duration: "1h",
-        price: "90€",
-        description:
-          "Soin anti-âge global alliant luxe et volupté grâce au pouvoir du caviar.",
-        details: "Anti-âge global et taches pigmentaires",
         brand: "MySpa",
         featured: true,
       },
@@ -100,13 +124,13 @@ export default function Visage() {
       },
       {
         id: 7,
-        name: "HydraFace Pureté",
+        name: "Hydraskin Pureté",
         duration: "1h",
-        price: "80€",
+        price: "85€",
         durationWithLed: "1h15 avec LED thérapie",
-        priceWithLed: "120€",
+        priceWithLed: "125€",
         description:
-          "Nettoyage intense combiné à un masque hydratant et à la cryothérapie pour une peau nettoyée et une luminosité spectaculaire.",
+          "Nettoyage intense pour retrouver une peau plus nette.",
         details: "",
         brand: "Yumi Beauty",
         technology: "HydraFace",
@@ -116,19 +140,19 @@ export default function Visage() {
         id: 8,
         name: "Soin Ciblé Anti-Âge",
         duration: "1h",
-        price: "90€",
+        price: "95€",
         durationWithLed: "1h15 avec LED thérapie",
-        priceWithLed: "130€",
+        priceWithLed: "135€",
         description:
           "Soin anti-âge avec ultrasons, radiofréquence, électrostimulation pour une peau nettoyée et une luminosité spectaculaire.",
-        details: "Visage et cou avec masque et cryo.",
+        details: "Visage et cou.",
         brand: "Yumi Beauty",
         technology: "HydraFace",
         featured: true,
       },
       {
         id: 9,
-        name: "HydraFace Prestige",
+        name: "Hydraskin Prestige",
         duration: "1h30",
         price: "120€",
         durationWithLed: "1h45 avec LED thérapie",
@@ -223,18 +247,18 @@ export default function Visage() {
     hydraface: [
       {
         id: 16,
-        name: "Cure de 3 soins pureté + LED",
+        name: "Cure de 3 soins Pureté + LED",
         duration: "3 séances",
-        price: "320€",
+        price: "335€",
         description: "3 soins purifiants pour une peau nettoyée en profondeur.",
         details: "Un soin par mois.",
         type: "cure",
       },
       {
         id: 17,
-        name: "Cure de 4 soins ciblé anti-âge + LED",
+        name: "Cure de 4 soins ciblé Anti-Âge + LED",
         duration: "4 séances",
-        price: "470€",
+        price: "485€",
         description: "Cure intensive pour un résultat optimal.",
         details: "Un soin par semaine.",
         type: "cure",
@@ -248,6 +272,17 @@ export default function Visage() {
         description:
           "3 soins complets pour une peau nettoyée et un effet anti-âge global.",
         details: "Un soin par mois.",
+        type: "cure",
+        featured: true,
+      },
+      {
+        id: 25,
+        name: "Cure complète 5 soins Prestige + Anti-Âge",
+        duration: "5 séances",
+        price: "650€",
+        description:
+          "Cure complète de 2 soins Prestige + LED et 3 soins ciblés Anti-Âge + LED.",
+        details: "Un soin par semaine.",
         type: "cure",
         featured: true,
       },
@@ -388,9 +423,14 @@ export default function Visage() {
                         💎 Yumi Beauty
                       </span>
                     )}
+                    {soin.brand === "Ella Baché" && (
+                      <span className="bg-gradient-to-r from-gray-800 to-pink-400 text-white px-3 py-1 rounded-full text-xs font-semibold">
+                        🌹 Ella Baché
+                      </span>
+                    )}
                     {soin.technology === "HydraFace" && (
                       <span className="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-xs font-semibold">
-                        💧 HydraFace
+                        💧 Hydraskin
                       </span>
                     )}
                     {soin.technology === "LED IR 2.0" && (
@@ -481,6 +521,16 @@ export default function Visage() {
                           </div>
                         </div>
                       )}
+                      {soin.optionPointsNoirs && (
+                        <div className="flex justify-between items-center">
+                          <div className="text-nude-500 text-sm font-medium">
+                            Option Points noirs
+                          </div>
+                          <div className="text-lg font-semibold text-nude-500">
+                            +10€
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -554,6 +604,130 @@ export default function Visage() {
           </div>
         </div>
       </section>
+
+      {/* Encart informatif soins traditionnels MySpa */}
+      {activeTab === "traditionnels" && (
+        <section className="pb-8 -mt-8">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div
+              className="bg-nude-100 border border-nude-300 rounded-2xl p-6 text-center"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <p className="text-nude-700 leading-relaxed text-sm">
+                Ces soins incluent la vapeur et le retrait des points noirs
+                manuel. Il s&apos;agit d&apos;un nettoyage léger. Si vous
+                souhaitez un nettoyage de peau plus profond, il faut vous
+                orienter sur les soins Hydraskin Pureté ou Prestige.
+              </p>
+            </motion.div>
+          </div>
+        </section>
+      )}
+
+      {/* Section Partenaire Ella Baché */}
+      {activeTab === "ellabache" && (
+        <section className="py-16 bg-gradient-to-br from-pink-50 to-gray-50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl md:text-5xl font-serif font-light text-gray-800 mb-6">
+                Notre Partenaire Ella Baché
+              </h2>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+              <motion.div
+                className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300"
+                whileHover={{ scale: 1.02, y: -3 }}
+                transition={{ duration: 0.2 }}
+              >
+                <div className="relative h-48 mb-4">
+                  <Image
+                    src="/image/creme-royale-ella.jpg"
+                    alt="Crème Royale Ella Baché"
+                    fill
+                    className="object-cover rounded-xl"
+                  />
+                </div>
+                <h3 className="text-lg font-serif font-semibold text-gray-700 text-center">
+                  Crème Royale Nutri-Action
+                </h3>
+              </motion.div>
+
+              <motion.div
+                className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300"
+                whileHover={{ scale: 1.02, y: -3 }}
+                transition={{ duration: 0.2 }}
+              >
+                <div className="relative h-48 mb-4">
+                  <Image
+                    src="/image/ella-bache-2.jpg"
+                    alt="Collection Ella Baché"
+                    fill
+                    className="object-cover rounded-xl"
+                  />
+                </div>
+                <h3 className="text-lg font-serif font-semibold text-gray-700 text-center">
+                  Collection Ella Baché
+                </h3>
+              </motion.div>
+
+              <motion.div
+                className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300"
+                whileHover={{ scale: 1.02, y: -3 }}
+                transition={{ duration: 0.2 }}
+              >
+                <div className="relative h-48 mb-4">
+                  <Image
+                    src="/image/ella-bache3.webp"
+                    alt="Produits Ella Baché"
+                    fill
+                    className="object-cover rounded-xl"
+                  />
+                </div>
+                <h3 className="text-lg font-serif font-semibold text-gray-700 text-center">
+                  Produits Ella Baché
+                </h3>
+              </motion.div>
+            </div>
+
+            <div className="text-center">
+              <div className="bg-white rounded-2xl p-8 shadow-lg max-w-4xl mx-auto border-t-4 border-pink-300">
+                <h3 className="text-2xl font-serif font-semibold text-gray-800 mb-4">
+                  La Maison Dermo-Esthétique Ella Baché
+                </h3>
+                <p className="text-gray-600 leading-relaxed mb-4">
+                  La Maison Dermo-Esthétique Ella Baché offre des soins haute
+                  performance sur mesure, accompagnés d&apos;outils et de
+                  produits hautement concentrés pour des résultats visibles dès
+                  le 1er soin et dans le plus grand respect de votre peau.
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-6">
+                  Nous venons vous apporter une solution pour traiter un besoin
+                  de peau spécifique actuel. Ce sont des soins inspirés purement
+                  de la dermatologie et de la médecine esthétique.
+                </p>
+                <div className="grid md:grid-cols-3 gap-4 text-sm">
+                  <div className="flex items-center justify-center space-x-2 text-gray-600">
+                    <span className="text-pink-400">🇫🇷</span>
+                    <span>Produits français</span>
+                  </div>
+                  <div className="flex items-center justify-center space-x-2 text-gray-600">
+                    <span className="text-pink-400">🌿</span>
+                    <span>Cosméceutique naturelle</span>
+                  </div>
+                  <div className="flex items-center justify-center space-x-2 text-gray-600">
+                    <span className="text-pink-400">💎</span>
+                    <span>Inspiré de la médecine esthétique</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Section LED Thérapie Info */}
       {activeTab === "led" && (
@@ -872,13 +1046,13 @@ export default function Visage() {
         </section>
       )}
 
-      {/* Section HydraFace Contre-indications */}
+      {/* Section Hydraskin Contre-indications */}
       {activeTab === "hydraface" && (
         <section className="py-16 bg-gradient-to-br from-cyan-50 to-blue-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl font-serif font-light text-nude-700 mb-6">
-                HydraFace by Yumi Beauty
+                Hydraskin by Yumi Beauty
               </h2>
               <p className="text-xl text-nude-600 max-w-4xl mx-auto leading-relaxed">
                 Technologie avancée pour un nettoyage profond et une
@@ -894,7 +1068,7 @@ export default function Visage() {
                 transition={{ duration: 0.2 }}
               >
                 <h3 className="text-2xl font-serif font-semibold text-orange-800 mb-6">
-                  Contre-indications HydraFace
+                  Contre-indications Hydraskin
                 </h3>
                 <div className="space-y-4 text-orange-700">
                   <div className="flex items-start space-x-3">
@@ -999,13 +1173,13 @@ export default function Visage() {
                 <div className="relative h-48 mb-4">
                   <Image
                     src="/image/agrume.jpeg"
-                    alt="Nouveauté Agrumes MySpa"
+                    alt="Voyages Agrumes MySpa"
                     fill
                     className="object-cover rounded-xl"
                   />
                 </div>
                 <h3 className="text-lg font-serif font-semibold text-nude-700 text-center">
-                  Nouveauté Agrumes
+                  Voyages Agrumes
                 </h3>
               </motion.div>
 

@@ -211,7 +211,7 @@ export default function Home() {
               et un espace accueil avec un pôle onglerie mains et pieds. Nous
               proposons des massages bien-être, des soins du corps, des soins du
               visage traditionnels ou avec des technologies tel que le soin
-              Hydraface avec la machine V3 de chez Yumi Beauty, le traitement
+              Hydraskin avec la machine ineaskin de chez Yumi Beauty, le traitement
               LED Thérapie de chez KBS, le Skinnéo Stimulation avec l&apos;ACS
               SkinNeedler… et d&apos;autres prestations esthétiques.
             </p>
@@ -394,15 +394,15 @@ export default function Home() {
                 transition={{ duration: 0.3 }}
               >
                 <h3 className="text-2xl font-serif font-semibold text-nude-700 mb-4">
-                  Hammam/Sauna
+                  Hammam / Sauna / Jacuzzi
                 </h3>
                 <div className="space-y-2 text-nude-700 mb-4">
                   <div className="flex justify-between">
-                    <span>Hammam ou sauna seul 45 min :</span>
+                    <span>1 équipement (45 min) :</span>
                     <span className="font-semibold">30€</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Hammam et Sauna 1h :</span>
+                    <span>2 équipements (1h) :</span>
                     <span className="font-semibold">45€</span>
                   </div>
                 </div>

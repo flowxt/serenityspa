@@ -125,7 +125,7 @@ export default function Soins() {
         id: 11,
         name: "Massage Suédois",
         duration: "1h15",
-        price: "95€",
+        price: "99€",
         description:
           "Massage type sportif, lent et appuyé pour un relâchement profond des muscles.",
         category: "mondes",
@@ -204,7 +204,7 @@ export default function Soins() {
         id: 18,
         name: "Duo Complice Visage et Corps",
         duration: "1h",
-        price: "190€",
+        price: "200€",
         description: "30min de massage et 30 min de soin visage",
         category: "famille",
         type: "duo",
@@ -453,7 +453,7 @@ export default function Soins() {
                     )}
                     {soin.technology === "HydraFace" && (
                       <span className="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-xs font-semibold">
-                        💧 HydraFace
+                        💧 Hydraskin
                       </span>
                     )}
                   </div>
@@ -528,6 +528,10 @@ export default function Soins() {
                     <div className="flex justify-between">
                       <span>5 massages 1h</span>
                       <span className="font-semibold">360€</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>5 massages 1h15</span>
+                      <span className="font-semibold">425€</span>
                     </div>
                     <div className="flex justify-between">
                       <span>5 massages 1h30</span>
